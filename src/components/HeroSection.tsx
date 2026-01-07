@@ -1,15 +1,12 @@
 import heroImage from "@/assets/hero-aerospace.jpg";
 import { Button } from "@/components/ui/button";
-
 const REGISTRATION_URL = "https://lu.ma/georgetown-natsec-2026";
-
 const HeroSection = () => {
-  return (
-    <section className="bg-primary">
+  return <section className="bg-primary">
       {/* Header / Branding */}
       <div className="content-container pt-8 pb-6">
-        <div className="flex items-center gap-3">
-          <span className="text-primary-foreground font-serif text-xl tracking-wide">
+        <div className="gap-3 flex items-center justify-start">
+          <span className="text-primary-foreground font-serif text-xl tracking-wide text-center">
             Georgetown
           </span>
           <span className="text-primary-foreground/60">|</span>
@@ -33,11 +30,7 @@ const HeroSection = () => {
 
       {/* Hero Image */}
       <div className="max-w-5xl mx-auto px-6">
-        <img
-          src={heroImage}
-          alt="Aerospace manufacturing facility with American flag"
-          className="w-full h-auto object-cover"
-        />
+        <img src={heroImage} alt="Aerospace manufacturing facility with American flag" className="w-full h-auto object-cover" />
       </div>
 
       {/* CTA Button */}
@@ -48,8 +41,6 @@ const HeroSection = () => {
           </a>
         </Button>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default HeroSection;
