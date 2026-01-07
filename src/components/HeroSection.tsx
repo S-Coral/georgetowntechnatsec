@@ -6,9 +6,7 @@ const HeroSection = () => {
       {/* Header / Branding */}
       <div className="content-container pt-8 pb-6">
         <div className="gap-3 flex items-center justify-start">
-          <span className="text-primary-foreground font-serif text-xl tracking-wide text-center">
-            Georgetown
-          </span>
+          <span className="text-primary-foreground font-serif text-xl tracking-wide text-center">                        Georgetown University</span>
           <span className="text-primary-foreground/60">|</span>
           <div className="text-primary-foreground/90 text-sm leading-tight">
             <div>Center for Security and</div>
@@ -23,14 +21,12 @@ const HeroSection = () => {
           2026 Georgetown National Security &<br />
           Technology Summit
         </h1>
-        <p className="text-primary-foreground/80 mt-6 text-lg md:text-xl font-serif italic">
-          Join us for a day of groundbreaking discussion and inspiration
-        </p>
+        <p className="text-primary-foreground/80 mt-6 text-lg md:text-xl font-serif italic">Join us for a day of impactful conversation and connection</p>
       </div>
 
       {/* Hero Image */}
       <div className="max-w-5xl mx-auto px-6">
-        <img src={heroImage} alt="Aerospace manufacturing facility with American flag" className="w-full h-auto object-cover" />
+        <img alt="Aerospace manufacturing facility with American flag" className="w-full h-auto object-cover" src="/lovable-uploads/929ca311-86fe-4652-8747-7341e90e9165.jpg" />
       </div>
 
       {/* CTA Button */}
