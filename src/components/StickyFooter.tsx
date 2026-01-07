@@ -1,0 +1,44 @@
+import { Button } from "@/components/ui/button";
+
+const REGISTRATION_URL = "https://lu.ma/georgetown-natsec-2026";
+
+const StickyFooter = () => {
+  return (
+    <>
+      {/* CTA Bar */}
+      <div className="bg-primary py-6">
+        <div className="content-container flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="text-primary-foreground font-serif text-lg italic">
+            Will you join us?
+          </p>
+          <Button variant="footer" size="lg" asChild>
+            <a href={REGISTRATION_URL} target="_blank" rel="noopener noreferrer">
+              Register
+            </a>
+          </Button>
+        </div>
+      </div>
+
+      {/* Footer Branding */}
+      <footer className="bg-primary border-t border-primary-foreground/10 py-8">
+        <div className="content-container">
+          <div className="flex items-center gap-3 mb-4">
+            <span className="text-primary-foreground font-serif text-xl tracking-wide">
+              Georgetown
+            </span>
+            <span className="text-primary-foreground/60">|</span>
+            <div className="text-primary-foreground/90 text-sm leading-tight">
+              <div>Center for Security and</div>
+              <div className="italic">Emerging Technology</div>
+            </div>
+          </div>
+          <p className="text-primary-foreground/70 text-sm">
+            3300 Whitehaven St NW, Washington, DC 20007
+          </p>
+        </div>
+      </footer>
+    </>
+  );
+};
+
+export default StickyFooter;

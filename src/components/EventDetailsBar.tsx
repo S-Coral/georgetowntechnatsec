@@ -1,0 +1,25 @@
+const EventDetailsBar = () => {
+  return (
+    <section className="bg-primary-light py-10">
+      <div className="content-container">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-center md:text-left">
+          {/* When */}
+          <div>
+            <h2 className="section-header text-primary-foreground/70 mb-3">WHEN</h2>
+            <p className="text-primary-foreground text-lg">March 15, 2026</p>
+            <p className="text-primary-foreground/90">8:00am – 5:00pm</p>
+          </div>
+
+          {/* Where */}
+          <div className="md:text-right">
+            <h2 className="section-header text-primary-foreground/70 mb-3">WHERE</h2>
+            <p className="text-primary-foreground text-lg">Georgetown University Hotel and Conference Center</p>
+            <p className="text-primary-foreground/90">Washington, DC</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default EventDetailsBar;
