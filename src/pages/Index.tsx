@@ -4,6 +4,7 @@ import AgendaSection from "@/components/AgendaSection";
 import PanelThemesSection from "@/components/PanelThemesSection";
 import PricingSection from "@/components/PricingSection";
 import VenueSection from "@/components/VenueSection";
+import SponsorsSection from "@/components/SponsorsSection";
 import StickyFooter from "@/components/StickyFooter";
 
 const Index = () => {
@@ -14,6 +15,7 @@ const Index = () => {
       <AgendaSection />
       <PanelThemesSection />
       <PricingSection />
+      <SponsorsSection />
       <VenueSection />
       <StickyFooter />
     </main>
