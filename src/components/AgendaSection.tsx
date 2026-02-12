@@ -40,7 +40,7 @@ const AgendaSection = () => {
             April 17th, 2026
           </h3>
           <p className="text-muted-foreground italic mb-6">
-            Location: To Bo Announced   
+            Conference Location: To Bo Announced   
           </p>
           <div className="space-y-4">
             {dayTwoEvents.map((event, index) => <p key={index} className="text-foreground">
