@@ -33,7 +33,7 @@ const StickyFooter = () => {
             </div>
           </div>
           <p className="text-primary-foreground/70 text-sm">
-            3300 Whitehaven St NW, Washington, DC 20007
+            3700 O St NW, Washington, DC 20057
           </p>
         </div>
       </footer>
