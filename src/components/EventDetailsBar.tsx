@@ -5,8 +5,9 @@ const EventDetailsBar = () => {
           {/* When */}
           <div>
             <h2 className="section-header text-primary-foreground/70 mb-3">WHEN</h2>
-            <p className="text-primary-foreground text-lg">Career Fair: Thursday April 16, 2026
-3:00pm – 5:00pm
+            <p className="text-primary-foreground text-lg">Career Fair: Thursday April 16, 2026 3:00pm – 5:00pm 
+
+
 Conference: Friday April 17, 2026</p>
             <p className="text-primary-foreground/90">8:00am – 5:00pm</p>
           </div>
@@ -19,6 +20,5 @@ Conference: Friday April 17, 2026</p>
           </div>
         </div>
       </div>
-    </section>;
-};
+    </section>;};
 export default EventDetailsBar;
