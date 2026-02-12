@@ -1,6 +1,6 @@
 import heroImage from "@/assets/hero-aerospace.jpg";
 import { Button } from "@/components/ui/button";
-const REGISTRATION_URL = "https://lu.ma/georgetown-natsec-2026";
+const REGISTRATION_URL = "https://luma.com/ia6gmak0";
 const HeroSection = () => {
   return <section className="bg-primary">
       {/* Header / Branding */}
