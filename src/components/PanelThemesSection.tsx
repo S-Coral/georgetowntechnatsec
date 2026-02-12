@@ -42,9 +42,9 @@ const PanelThemesSection = () => {
         <div className="border-t border-border">
           {panels.map((panel, index) =>
           <div key={index} className="panel-row">
-              <h3 className="font-sans font-semibold text-foreground">
-                {panel.title}
-              </h3>
+              
+
+
               
 
 
