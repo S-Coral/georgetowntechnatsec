@@ -25,26 +25,13 @@ const PricingSection = () => {
           </p>
 
           <div>
-            <p className="text-foreground mb-1">Career fair company registration:</p>
+            <p className="text-foreground mb-1">Career fair registration for students and companies:</p>
             <a
-              href="https://lu.ma/georgetown-careerfair-company"
+              href="https://luma.com/z37mxg60"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary hover:underline">
-
-              https://lu.ma/georgetown-careerfair-company
-            </a>
-          </div>
-
-          <div>
-            <p className="text-foreground mb-1">Career fair student registration:</p>
-            <a
-              href="https://lu.ma/georgetown-careerfair-student"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-primary hover:underline">
-
-              https://lu.ma/georgetown-careerfair-student
+              https://luma.com/z37mxg60
             </a>
           </div>
         </div>
