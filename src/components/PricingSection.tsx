@@ -5,17 +5,17 @@ const PricingSection = () => {
         <h2 className="section-header text-foreground">PRICING</h2>
 
         <div className="space-y-4 mb-12">
-          <p className="text-foreground">
-            Early Bird Pricing: $75 with Promo Code: EARLYBIRD (Offer Ends on 2/15/2026)
+          <p className="text-foreground">Early Bird Pricing: $45 (Offer Ends on 3/15/2026)
+
           </p>
-          <p className="text-foreground">
-            General Admission: $100
+          <p className="text-foreground">General Admission: $95
+
           </p>
-          <p className="text-foreground">
-            Students: $25 with Promo Code (Provided when registering with university email account)
+          <p className="text-foreground">Students: $30 (Provided when registering with university email account)
+
           </p>
-          <p className="text-foreground">
-            Active Duty Military and Government: $50 with Promo Code (Provided when registering)
+          <p className="text-foreground">Active Duty Military and Government: $50 (Provided when registering with a .gov or .mil email account)
+
           </p>
         </div>
 
@@ -26,31 +26,31 @@ const PricingSection = () => {
 
           <div>
             <p className="text-foreground mb-1">Career fair company registration:</p>
-            <a 
-              href="https://lu.ma/georgetown-careerfair-company" 
-              target="_blank" 
+            <a
+              href="https://lu.ma/georgetown-careerfair-company"
+              target="_blank"
               rel="noopener noreferrer"
-              className="text-primary hover:underline"
-            >
+              className="text-primary hover:underline">
+
               https://lu.ma/georgetown-careerfair-company
             </a>
           </div>
 
           <div>
             <p className="text-foreground mb-1">Career fair student registration:</p>
-            <a 
-              href="https://lu.ma/georgetown-careerfair-student" 
-              target="_blank" 
+            <a
+              href="https://lu.ma/georgetown-careerfair-student"
+              target="_blank"
               rel="noopener noreferrer"
-              className="text-primary hover:underline"
-            >
+              className="text-primary hover:underline">
+
               https://lu.ma/georgetown-careerfair-student
             </a>
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
 
 export default PricingSection;

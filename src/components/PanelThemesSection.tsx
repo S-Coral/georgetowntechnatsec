@@ -37,18 +37,18 @@ const PanelThemesSection = () => {
   return (
     <section className="bg-background py-20">
       <div className="content-container">
-        <h2 className="section-header text-foreground">PANEL THEMES</h2>
+        <h2 className="section-header text-foreground">PANEL THEMES: COMING SOON</h2>
 
         <div className="border-t border-border">
-          {panels.map((panel, index) =>
-          <div key={index} className="panel-row">
-              
+          {panels.map((panel, index) => {}
 
 
-              
 
 
-            </div>
+
+
+
+
           )}
         </div>
       </div>
