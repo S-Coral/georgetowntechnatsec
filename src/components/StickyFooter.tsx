@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 
-const REGISTRATION_URL = "https://lu.ma/georgetown-natsec-2026";
+const REGISTRATION_URL = "https://luma.com/ia6gmak0";
 
 const StickyFooter = () => {
   return (
