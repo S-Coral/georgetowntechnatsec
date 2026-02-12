@@ -1,28 +1,49 @@
-const sponsors: { src: string; alt: string }[] = [
-  // Add sponsor logos here, e.g.:
+type LogoEntry = { src: string; alt: string };
+
+const hosts: LogoEntry[] = [
+  // { src: "/lovable-uploads/host1.png", alt: "Host Name" },
+];
+
+const partners: LogoEntry[] = [
+  // { src: "/lovable-uploads/partner1.png", alt: "Partner Name" },
+];
+
+const sponsors: LogoEntry[] = [
   // { src: "/lovable-uploads/sponsor1.png", alt: "Sponsor Name" },
 ];
+
+const LogoGrid = ({ items }: { items: LogoEntry[] }) =>
+  items.length > 0 ? (
+    <div className="flex flex-wrap items-center justify-center gap-10 md:gap-16">
+      {items.map((item, i) => (
+        <img
+          key={i}
+          src={item.src}
+          alt={item.alt}
+          className="h-16 md:h-20 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
+        />
+      ))}
+    </div>
+  ) : (
+    <p className="text-muted-foreground text-lg">Coming soon.</p>
+  );
 
 const SponsorsSection = () => {
   return (
     <section className="bg-background py-20">
-      <div className="content-container">
-        <h2 className="section-header text-foreground">SPONSORS</h2>
-
-        {sponsors.length > 0 ? (
-          <div className="flex flex-wrap items-center justify-center gap-10 md:gap-16">
-            {sponsors.map((sponsor, index) => (
-              <img
-                key={index}
-                src={sponsor.src}
-                alt={sponsor.alt}
-                className="h-16 md:h-20 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
-              />
-            ))}
-          </div>
-        ) : (
-          <p className="text-muted-foreground text-lg">Coming soon.</p>
-        )}
+      <div className="content-container space-y-16">
+        <div>
+          <h2 className="section-header text-foreground">HOSTS</h2>
+          <LogoGrid items={hosts} />
+        </div>
+        <div>
+          <h2 className="section-header text-foreground">PARTNERS</h2>
+          <LogoGrid items={partners} />
+        </div>
+        <div>
+          <h2 className="section-header text-foreground">SPONSORS</h2>
+          <LogoGrid items={sponsors} />
+        </div>
       </div>
     </section>
   );
