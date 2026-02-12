@@ -40,16 +40,12 @@ const PanelThemesSection = () => {
         <h2 className="section-header text-foreground">PANEL THEMES: COMING SOON</h2>
 
         <div className="border-t border-border">
-          {panels.map((panel, index) => {}
-
-
-
-
-
-
-
-
-          )}
+          {panels.map((panel, index) => (
+            <div key={index} className="border-b border-border py-6 flex flex-col md:flex-row md:items-start gap-2 md:gap-12">
+              <h3 className="font-serif font-bold text-foreground md:w-1/3 text-lg">{panel.title}</h3>
+              <p className="text-muted-foreground md:w-2/3">{panel.description}</p>
+            </div>
+          ))}
         </div>
       </div>
     </section>);
