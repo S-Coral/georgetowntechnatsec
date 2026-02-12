@@ -5,12 +5,11 @@ const EventDetailsBar = () => {
           {/* When */}
           <div>
             <h2 className="section-header text-primary-foreground/70 mb-3">WHEN</h2>
-            <p className="text-primary-foreground text-lg">Career Fair: Thursday April 16, 2026 3:00pm – 5:00pm    
-
-
-          </p>
+            <p className="text-primary-foreground text-lg">Career Fair: Thursday April 16, 2026 3:00pm – 5:00pm</p>
             <p className="text-primary-foreground/90 text-lg">
-Conference: Friday April 17, 2026    8:00am – 5:00pm</p>
+              Conference: Friday April 17, 2026<br />
+              8:00am – 5:00pm
+            </p>
           </div>
 
           {/* Where */}
@@ -21,4 +20,7 @@ Conference: Friday April 17, 2026    8:00am – 5:00pm</p>
           </div>
         </div>
       </div>
-    </section>;};export default EventDetailsBar;
+    </section>;
+};
+
+export default EventDetailsBar;
