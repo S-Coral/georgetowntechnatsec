@@ -11,7 +11,9 @@ const partners: LogoEntry[] = [
 ];
 
 const sponsors: LogoEntry[] = [
-  // { src: "/lovable-uploads/sponsor1.png", alt: "Sponsor Name" },
+  { src: "/lovable-uploads/SVDG_mark_Style_Guide_1.jpg", alt: "Silicon Valley Defense Group" },
+  { src: "/lovable-uploads/CMPFullLogo_Cropped_1.png", alt: "Common Mission Project" },
+  { src: "/lovable-uploads/WH_Action_Metallic_Logo_noTagline_1.png", alt: "With Honor" },
 ];
 
 const LogoGrid = ({ items }: { items: LogoEntry[] }) =>
@@ -39,12 +41,12 @@ const SponsorsSection = () => {
           <LogoGrid items={hosts} />
         </div>
         <div>
-          <h2 className="section-header text-foreground">PARTNERS</h2>
-          <LogoGrid items={partners} />
-        </div>
-        <div>
           <h2 className="section-header text-foreground">SPONSORS</h2>
           <LogoGrid items={sponsors} />
+        </div>
+        <div>
+          <h2 className="section-header text-foreground">PARTNERS</h2>
+          <LogoGrid items={partners} />
         </div>
       </div>
     </section>
