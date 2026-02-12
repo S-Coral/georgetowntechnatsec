@@ -1,7 +1,7 @@
 const PanelThemesSection = () => {
   const panels = [
   {
-    title: "Prime vs. Founder",
+    title: "Coming Soon",
     description: "Industry primes and startup founders provide insights on navigating the Defense-Tech ecosystem."
   },
   {
