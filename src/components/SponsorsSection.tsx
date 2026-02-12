@@ -7,7 +7,8 @@ const hosts: LogoEntry[] = [
 ];
 
 const partners: LogoEntry[] = [
-  // { src: "/lovable-uploads/partner1.png", alt: "Partner Name" },
+  { src: "/lovable-uploads/logo-shield-social.jpeg", alt: "Shield Capital" },
+  { src: "/lovable-uploads/The_Concord_Group.jpeg", alt: "The Concord Group" },
 ];
 
 const sponsors: LogoEntry[] = [
