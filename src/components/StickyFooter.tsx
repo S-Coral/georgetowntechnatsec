@@ -24,7 +24,7 @@ const StickyFooter = () => {
         <div className="content-container">
           <div className="flex items-center gap-3 mb-4">
             <span className="text-primary-foreground font-serif text-xl tracking-wide">
-              Georgetown
+              Georgetown's Students   
             </span>
             <span className="text-primary-foreground/60">|</span>
             <div className="text-primary-foreground/90 text-sm leading-tight">
@@ -37,8 +37,8 @@ const StickyFooter = () => {
           </p>
         </div>
       </footer>
-    </>
-  );
+    </>);
+
 };
 
 export default StickyFooter;

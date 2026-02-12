@@ -5,8 +5,8 @@ const HeroSection = () => {
   return <section className="bg-primary">
       {/* Header / Branding */}
       <div className="content-container pt-8 pb-6">
-        <div className="gap-3 flex items-center justify-start">
-          <span className="text-primary-foreground font-serif text-xl tracking-wide text-center">                        Georgetown University</span>
+        <div className="gap-3 flex items-start justify-center">
+          <span className="text-primary-foreground font-serif text-xl tracking-wide text-center"> Georgetown</span>
           <span className="text-primary-foreground/60">|</span>
           <div className="text-primary-foreground/90 text-sm leading-tight">
             <div>Center for Security and</div>
