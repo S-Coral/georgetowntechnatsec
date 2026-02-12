@@ -1,6 +1,6 @@
 const AgendaSection = () => {
   const dayOneEvents = [{
-    time: "1500 - 1700",
+    time: "1600 - 1800",
     title: "National Security Career Fair"
   }];
   const dayTwoEvents = [{
@@ -37,7 +37,7 @@ const AgendaSection = () => {
         {/* Day 2 */}
         <div>
           <h3 className="font-sans font-semibold text-foreground underline mb-3">
-            March 15th, 2026
+            April 17th, 2026
           </h3>
           <p className="text-muted-foreground italic mb-6">
             Location: Georgetown University Hotel and Conference Center, Washington, DC
