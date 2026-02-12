@@ -9,13 +9,8 @@ const EventDetailsBar = () => {
 
 
           </p>
-            <p className="text-primary-foreground/90 text-lg">
-
-
-
-
-Conference: Friday April 17, 2026
-8:00am – 5:00pm</p>
+            <p className="text-primary-foreground/90 text-lg">Conference: Friday April 17, 2026
+ 8:00am – 5:00pm</p>
           </div>
 
           {/* Where */}
