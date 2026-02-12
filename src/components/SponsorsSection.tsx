@@ -1,7 +1,9 @@
 type LogoEntry = { src: string; alt: string };
 
 const hosts: LogoEntry[] = [
-  // { src: "/lovable-uploads/host1.png", alt: "Host Name" },
+  { src: "/lovable-uploads/McDonough_Military_Association.jpg", alt: "McDonough Military Association" },
+  { src: "/lovable-uploads/MBA_E_VC_Club.png", alt: "Georgetown Entrepreneurship MBA Venture Capital Club" },
+  { src: "/lovable-uploads/CSET_Logo_Vertical_PMS293_1.png", alt: "Center for Security and Emerging Technology" },
 ];
 
 const partners: LogoEntry[] = [
