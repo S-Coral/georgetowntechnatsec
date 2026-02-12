@@ -9,7 +9,7 @@ const EventDetailsBar = () => {
 
 
           </p>
-            <p className="text-primary-foreground/90">
+            <p className="text-primary-foreground/90 text-lg">
 
 
 
