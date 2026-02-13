@@ -5,16 +5,16 @@ const PricingSection = () => {
         <h2 className="section-header text-foreground">PRICING</h2>
 
         <div className="space-y-4 mb-12">
-          <p className="text-foreground">Early Bird Pricing: $45 (Offer Ends on 3/15/2026)
+          <p className="text-foreground">Early Bird Pricing: TBA (Offer Ends on [Redacted])
 
           </p>
-          <p className="text-foreground">General Admission: $95
+          <p className="text-foreground">General Admission: TBA
 
           </p>
-          <p className="text-foreground">Students: $30 (Provided when registering with university email account)
+          <p className="text-foreground">Students: TBA (Provided when registering with university email account)
 
           </p>
-          <p className="text-foreground">Active Duty Military and Government: $50 (Provided when registering with a .gov or .mil email account)
+          <p className="text-foreground">Active Duty Military and Government: TBA (Provided when registering with a .gov or .mil email account)
 
           </p>
         </div>
