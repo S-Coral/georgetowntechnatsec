@@ -50,8 +50,8 @@ export default {
         },
       },
       fontFamily: {
-        serif: ['Playfair Display', 'Georgia', 'Times New Roman', 'serif'],
-        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
+        serif: ['Libre Caslon Text', 'Adobe Caslon Pro', 'Caslon', 'Georgia', 'serif'],
+        sans: ['Jost', 'Futura', 'Century Gothic', '-apple-system', 'sans-serif'],
       },
       borderRadius: {
         lg: "var(--radius)",

@@ -10,7 +10,7 @@ const HeroSection = () => {
           <span className="text-primary-foreground/60">|</span>
           <div className="text-primary-foreground/90 text-sm leading-tight">
             <div>Center for Security and</div>
-            <div className="italic">Emerging Technology</div>
+            <div>Emerging Technology</div>
           </div>
         </div>
       </div>
