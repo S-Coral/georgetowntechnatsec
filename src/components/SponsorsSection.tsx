@@ -14,6 +14,7 @@ const sponsors: LogoEntry[] = [
   { src: "/lovable-uploads/SVDG_mark_Style_Guide_1.jpg", alt: "Silicon Valley Defense Group", href: "https://www.siliconvalleydefense.org/" },
   { src: "/lovable-uploads/CMPFullLogo_Cropped_1.png", alt: "Common Mission Project", href: "https://www.commonmission.us/" },
   { src: "/lovable-uploads/WH_Action_Metallic_Logo_noTagline_1.png", alt: "With Honor", href: "https://withhonor.org/" },
+  { src: "/lovable-uploads/shield-capital.jpeg", alt: "Shield Capital", href: "https://www.shieldcap.com/" },
 ];
 
 const LogoGrid = ({ items }: { items: LogoEntry[] }) =>
