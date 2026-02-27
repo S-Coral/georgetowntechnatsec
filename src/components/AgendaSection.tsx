@@ -2,6 +2,9 @@ const AgendaSection = () => {
   const dayOneEvents = [{
     time: "1500 - 1700",
     title: "National Security Career Fair"
+  }, {
+    time: "1700 - 1900",
+    title: "National Security Happy Hour, Sponsored by Shield Capital"
   }];
   const dayTwoEvents = [{
     time: "0800 - 0900",
