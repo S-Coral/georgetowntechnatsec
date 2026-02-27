@@ -1,6 +1,6 @@
 const AgendaSection = () => {
   const dayOneEvents = [{
-    time: "1600 - 1800",
+    time: "1500 - 1700",
     title: "National Security Career Fair"
   }];
   const dayTwoEvents = [{

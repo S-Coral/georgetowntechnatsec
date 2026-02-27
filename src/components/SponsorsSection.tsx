@@ -1,3 +1,5 @@
+import shieldCapitalLogo from "@/assets/shield-capital-cropped.png";
+
 type LogoEntry = { src: string; alt: string; href: string; invertOnLight?: boolean };
 
 const hosts: LogoEntry[] = [
@@ -14,7 +16,7 @@ const sponsors: LogoEntry[] = [
   { src: "/lovable-uploads/SVDG_mark_Style_Guide_1.jpg", alt: "Silicon Valley Defense Group", href: "https://www.siliconvalleydefense.org/" },
   { src: "/lovable-uploads/CMPFullLogo_Cropped_1.png", alt: "Common Mission Project", href: "https://www.commonmission.us/" },
   { src: "/lovable-uploads/WH_Action_Metallic_Logo_noTagline_1.png", alt: "With Honor", href: "https://withhonor.org/" },
-  { src: "/lovable-uploads/shield-capital.jpeg", alt: "Shield Capital", href: "https://www.shieldcap.com/", invertOnLight: true },
+  { src: shieldCapitalLogo, alt: "Shield Capital", href: "https://www.shieldcap.com/", invertOnLight: true },
 ];
 
 const LogoGrid = ({ items }: { items: LogoEntry[] }) =>
@@ -25,7 +27,7 @@ const LogoGrid = ({ items }: { items: LogoEntry[] }) =>
           <img
             src={item.src}
             alt={item.alt}
-            className={`${item.invertOnLight ? 'h-24 md:h-28' : 'h-16 md:h-20'} w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300${item.invertOnLight ? ' invert mix-blend-multiply dark:invert-0 dark:mix-blend-screen' : ''}`}
+            className={`${item.invertOnLight ? 'h-40 md:h-48' : 'h-16 md:h-20'} w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300${item.invertOnLight ? ' invert mix-blend-multiply dark:invert-0 dark:mix-blend-screen' : ''}`}
           />
         </a>
       ))}
