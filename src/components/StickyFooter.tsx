@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 
-const REGISTRATION_URL = "https://luma.com/ia6gmak0";
+const REGISTRATION_URL = "https://www.eventbrite.com/e/georgetown-technology-national-security-conference-tickets-1984102229178?utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp&aff=ebdsshcopyurl";
 
 const StickyFooter = () => {
   return (
