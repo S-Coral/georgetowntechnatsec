@@ -24,13 +24,13 @@ const StickyFooter = () => {
         <div className="content-container">
           <div className="flex items-center gap-3 mb-4">
             <span className="text-primary-foreground font-serif text-xl tracking-wide">
-              Georgetown's Students   
+              Georgetown
             </span>
             <span className="text-primary-foreground/60">|</span>
-            <div className="text-primary-foreground/90 text-sm leading-tight">
+            <a href="https://cset.georgetown.edu/" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/90 text-sm leading-tight hover:text-primary-foreground transition-colors">
               <div>Center for Security and</div>
               <div>Emerging Technology</div>
-            </div>
+            </a>
           </div>
           <p className="text-primary-foreground/70 text-sm">
             3700 O St NW, Washington, DC 20057
