@@ -26,7 +26,7 @@ const AgendaSection = () => {
         {/* Day 1 */}
         <div className="mb-12">
           <h3 className="font-sans font-semibold text-foreground underline mb-3">April 16th, 2026</h3>
-          <p className="text-muted-foreground italic mb-6">Career Fair Location: To Be Announced   </p>
+          <p className="text-muted-foreground italic mb-6">Career Fair: Register for Location   </p>
           <div className="space-y-4">
             {dayOneEvents.map((event, index) => <p key={index} className="text-foreground">
                 {event.time}: {event.title}
