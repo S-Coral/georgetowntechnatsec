@@ -3,7 +3,7 @@ const panelThemes = [
   "Cyber, and AI at Scale",
   "Ukraine, and Lessons from the Front",
   "Congress, Innovation, and America's National Security Future",
-  "Energetics, Capacity, and Building for the National Interest",
+  "Energetics, Capacity, and Building in the National Interest",
 ];
 
 const PanelThemesSection = () => {
