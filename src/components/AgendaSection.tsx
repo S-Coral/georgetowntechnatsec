@@ -31,6 +31,9 @@ const AgendaSection = () => {
             {dayOneEvents.map((event, index) => <p key={index} className="text-foreground">
                 {event.time}: {event.title}
               </p>)}
+            <a href="https://luma.com/z37mxg60" target="_blank" rel="noopener noreferrer" className="inline-block mt-4 text-primary font-semibold underline hover:text-primary/80 transition-colors">
+              Register for Career Fair
+            </a>
           </div>
         </div>
 

@@ -1,6 +1,6 @@
 import heroImage from "@/assets/hero-aerospace.jpg";
 import { Button } from "@/components/ui/button";
-const REGISTRATION_URL = "https://luma.com/ia6gmak0";
+const REGISTRATION_URL = "https://www.eventbrite.com/e/georgetown-technology-national-security-conference-tickets-1984102229178?utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp&aff=ebdsshcopyurl";
 const HeroSection = () => {
   return <section className="bg-primary">
       {/* Header / Branding */}
@@ -8,10 +8,10 @@ const HeroSection = () => {
         <div className="gap-3 flex items-start justify-center">
           <span className="text-primary-foreground font-serif text-xl tracking-wide text-center"> Georgetown</span>
           <span className="text-primary-foreground/60">|</span>
-          <div className="text-primary-foreground/90 text-sm leading-tight">
+          <a href="https://cset.georgetown.edu/" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/90 text-sm leading-tight hover:text-primary-foreground transition-colors">
             <div>Center for Security and</div>
             <div>Emerging Technology</div>
-          </div>
+          </a>
         </div>
       </div>
 

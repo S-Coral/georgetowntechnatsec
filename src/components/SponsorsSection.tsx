@@ -25,7 +25,7 @@ const LogoGrid = ({ items }: { items: LogoEntry[] }) =>
           <img
             src={item.src}
             alt={item.alt}
-            className={`h-16 md:h-20 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300${item.invertOnLight ? ' invert mix-blend-multiply dark:invert-0 dark:mix-blend-screen' : ''}`}
+            className={`${item.invertOnLight ? 'h-24 md:h-28' : 'h-16 md:h-20'} w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300${item.invertOnLight ? ' invert mix-blend-multiply dark:invert-0 dark:mix-blend-screen' : ''}`}
           />
         </a>
       ))}
