@@ -10,6 +10,7 @@ const hosts: LogoEntry[] = [
 
 const partners: LogoEntry[] = [
   { src: "/lovable-uploads/The_Concord_Group.jpeg", alt: "The Concord Group", href: "https://www.linkedin.com/company/concordnatsec/" },
+  { src: "/lovable-uploads/NDPI_Logo.jpeg", alt: "National Defense Policy Initiative", href: "https://www.instagram.com/ndpigu/" },
 ];
 
 const sponsors: LogoEntry[] = [
