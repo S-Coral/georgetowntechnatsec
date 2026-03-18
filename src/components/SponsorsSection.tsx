@@ -1,6 +1,6 @@
 import shieldCapitalLogo from "@/assets/shield-capital-cropped.png";
 
-type LogoEntry = { src: string; alt: string; href: string; invertOnLight?: boolean };
+type LogoEntry = { src: string; alt: string; href: string; invertOnLight?: boolean; maxWidth?: string };
 
 const hosts: LogoEntry[] = [
   { src: "/lovable-uploads/McDonough_Military_Association.jpg", alt: "McDonough Military Association", href: "https://www.linkedin.com/company/mcdonough-military-association-georgetown/about/" },
