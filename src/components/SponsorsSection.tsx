@@ -5,18 +5,19 @@ type LogoEntry = { src: string; alt: string; href: string; invertOnLight?: boole
 const hosts: LogoEntry[] = [
   { src: "/lovable-uploads/McDonough_Military_Association.jpg", alt: "McDonough Military Association", href: "https://www.linkedin.com/company/mcdonough-military-association-georgetown/about/" },
   { src: "/lovable-uploads/MBA_E_VC_Club.png", alt: "Georgetown Entrepreneurship MBA Venture Capital Club", href: "https://msbgeorgetown.campusgroups.com/evc/home/" },
+  { src: "/lovable-uploads/NDPI_Logo.jpeg", alt: "National Defense Policy Initiative", href: "https://www.instagram.com/ndpigu/" },
   { src: "/lovable-uploads/CSET_Logo_Vertical_PMS293_1.png", alt: "Center for Security and Emerging Technology", href: "https://cset.georgetown.edu/" },
 ];
 
 const partners: LogoEntry[] = [
   { src: "/lovable-uploads/The_Concord_Group.jpeg", alt: "The Concord Group", href: "https://www.linkedin.com/company/concordnatsec/" },
-  { src: "/lovable-uploads/NDPI_Logo.jpeg", alt: "National Defense Policy Initiative", href: "https://www.instagram.com/ndpigu/" },
 ];
 
 const sponsors: LogoEntry[] = [
   { src: "/lovable-uploads/SVDG_mark_Style_Guide_1.jpg", alt: "Silicon Valley Defense Group", href: "https://www.siliconvalleydefense.org/" },
   { src: "/lovable-uploads/CMPFullLogo_Cropped_1.png", alt: "Common Mission Project", href: "https://www.commonmission.us/" },
   { src: "/lovable-uploads/WH_Action_Metallic_Logo_noTagline_1.png", alt: "With Honor", href: "https://withhonor.org/" },
+  { src: "/lovable-uploads/Red_Cell_LogoLock_Black_300ppi.png", alt: "Red Cell", href: "#" },
   { src: shieldCapitalLogo, alt: "Shield Capital", href: "https://www.shieldcap.com/", invertOnLight: true },
 ];
 
