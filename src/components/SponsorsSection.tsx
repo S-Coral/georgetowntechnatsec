@@ -1,6 +1,6 @@
 import shieldCapitalLogo from "@/assets/shield-capital-cropped.png";
 
-type LogoEntry = { src: string; alt: string; href: string; invertOnLight?: boolean };
+type LogoEntry = { src: string; alt: string; href: string; invertOnLight?: boolean; maxWidth?: string };
 
 const hosts: LogoEntry[] = [
   { src: "/lovable-uploads/McDonough_Military_Association.jpg", alt: "McDonough Military Association", href: "https://www.linkedin.com/company/mcdonough-military-association-georgetown/about/" },
@@ -17,7 +17,7 @@ const sponsors: LogoEntry[] = [
   { src: "/lovable-uploads/SVDG_mark_Style_Guide_1.jpg", alt: "Silicon Valley Defense Group", href: "https://www.siliconvalleydefense.org/" },
   { src: "/lovable-uploads/CMPFullLogo_Cropped_1.png", alt: "Common Mission Project", href: "https://www.commonmission.us/" },
   { src: "/lovable-uploads/WH_Action_Metallic_Logo_noTagline_1.png", alt: "With Honor", href: "https://withhonor.org/" },
-  { src: "/lovable-uploads/Red_Cell_LogoLock_Black_300ppi.png", alt: "Red Cell", href: "#" },
+  { src: "/lovable-uploads/Red_Cell_LogoLock_Black_300ppi.png", alt: "Red Cell", href: "https://www.redcellpartners.com/", maxWidth: "180px" },
   { src: shieldCapitalLogo, alt: "Shield Capital", href: "https://www.shieldcap.com/", invertOnLight: true },
 ];
 
@@ -29,6 +29,7 @@ const LogoGrid = ({ items }: { items: LogoEntry[] }) =>
           <img
             src={item.src}
             alt={item.alt}
+            style={item.maxWidth ? { maxWidth: item.maxWidth } : undefined}
             className={`${item.invertOnLight ? 'h-40 md:h-48' : 'h-16 md:h-20'} w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300${item.invertOnLight ? ' invert mix-blend-multiply dark:invert-0 dark:mix-blend-screen' : ''}`}
           />
         </a>
