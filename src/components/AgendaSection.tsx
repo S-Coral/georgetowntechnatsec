@@ -1,6 +1,6 @@
 const AgendaSection = () => {
   const dayOneEvents = [{
-    time: "1500 - 1700",
+    time: "1400 - 1600",
     title: "National Security Career Fair"
   }, {
     time: "1700 - 1900",
@@ -16,11 +16,11 @@ const AgendaSection = () => {
     time: "1200 - 1300",
     title: "Lunch"
   }, {
-    time: "1300 - 1600",
+    time: "1300 - 1500",
     title: "Keynotes, Panels, & Networking (Keynote Speakers and Panelists Coming Soon)"
   }, {
-    time: "1600 - 1700",
-    title: "Happy Hour"
+    time: "1500 - 1600",
+    title: "Post-Conference Reception"
   }];
   return <section className="bg-muted py-20">
       <div className="content-container">

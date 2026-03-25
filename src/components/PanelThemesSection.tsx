@@ -1,9 +1,10 @@
 const panelThemes = [
   "How DC Shapes Defense Innovation",
   "Cyber, and AI at Scale",
-  "Ukraine, and Lessons from the Front",
+  "Evolution of Warfare in the 21st Century",
   "Congress, Innovation, and America's National Security Future",
-  "Energetics, Capacity, and Building in the National Interest",
+  "Building in the National Interest",
+  "Building the Next Generation of National Security Talent",
 ];
 
 const PanelThemesSection = () => {
