@@ -11,6 +11,7 @@ const hosts: LogoEntry[] = [
 
 const partners: LogoEntry[] = [
   { src: "/lovable-uploads/The_Concord_Group.jpeg", alt: "The Concord Group", href: "https://www.linkedin.com/company/concordnatsec/" },
+  { src: "/lovable-uploads/nsls_logo_circle_1.png", alt: "National Security Law Society", href: "#" },
 ];
 
 const sponsors: LogoEntry[] = [
