@@ -18,8 +18,8 @@ const HeroSection = () => {
       {/* Event Title */}
       <div className="content-container text-center py-12 md:py-16">
         <h1 className="text-primary-foreground font-serif text-3xl md:text-5xl lg:text-6xl leading-tight text-balance">
-          2026 Georgetown National Security &<br />
-          Technology Summit
+          Georgetown Technology &<br />
+          National Security Conference
         </h1>
         <p className="text-primary-foreground/80 mt-6 text-lg md:text-xl font-serif italic">Join us for a day of impactful conversation and connection</p>
       </div>
