@@ -1,8 +1,10 @@
 import { useState } from "react";
 import congressPanelImage from "@/assets/congress-panel.png";
+import dcDefensePanelImage from "@/assets/dc-defense-panel.png";
 
 const AgendaSection = () => {
   const [congressOpen, setCongressOpen] = useState(false);
+  const [dcDefenseOpen, setDcDefenseOpen] = useState(false);
 
   const dayOneEvents = [{
     time: "1400 - 1600",
@@ -24,7 +26,8 @@ const AgendaSection = () => {
     expandable: true
   }, {
     time: "9:30am – 9:55am",
-    title: "How DC Shapes Defense Innovation"
+    title: "How DC Shapes Defense Innovation",
+    expandable: "dcDefense"
   }, {
     time: "10:05am – 10:35am",
     title: "Cyber & AI at Scale"
@@ -82,7 +85,7 @@ const AgendaSection = () => {
           </p>
           <div className="space-y-4">
             {dayTwoEvents.map((event, index) => {
-              if (event.expandable) {
+              if (event.expandable === true) {
                 return (
                   <div key={index}>
                     <p
@@ -100,6 +103,30 @@ const AgendaSection = () => {
                         />
                         <p className="text-muted-foreground mt-3 text-sm italic">
                           Representative Adam Smith (D-WA) Ranking Member, House Armed Services Committee in conversation with Winn Howard, Georgetown MSFS/MBA '26
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                );
+              }
+              if (event.expandable === "dcDefense") {
+                return (
+                  <div key={index}>
+                    <p
+                      className="text-foreground cursor-pointer hover:text-primary transition-colors"
+                      onClick={() => setDcDefenseOpen(!dcDefenseOpen)}
+                    >
+                      {event.time}: {event.title} <span className="text-sm ml-1">{dcDefenseOpen ? "▲" : "▼"}</span>
+                    </p>
+                    {dcDefenseOpen && (
+                      <div className="mt-4 ml-4 max-w-2xl">
+                        <img
+                          src={dcDefensePanelImage}
+                          alt="Capital as a Capability: How DC Shapes Defense Innovation"
+                          className="w-full h-auto rounded"
+                        />
+                        <p className="text-muted-foreground mt-3 text-sm italic">
+                          Gina Sims, Director of the newly reauthorized SBIR program, Matt Cronin (a16z), Christine Kueng (J2 Ventures), Hon. Veronica Daigle (RedCell Partners), in conversation with moderator Margo Spiritus (Georgetown MA-IBP '25 &amp; Georgetown EIR).
                         </p>
                       </div>
                     )}
