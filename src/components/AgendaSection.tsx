@@ -2,11 +2,13 @@ import { useState } from "react";
 import congressPanelImage from "@/assets/congress-panel.png";
 import dcDefensePanelImage from "@/assets/dc-defense-panel.png";
 import cyberAiPanelImage from "@/assets/cyber-ai-panel.png";
+import aiChinaPanelImage from "@/assets/ai-china-panel.png";
 
 const AgendaSection = () => {
   const [congressOpen, setCongressOpen] = useState(false);
   const [dcDefenseOpen, setDcDefenseOpen] = useState(false);
   const [cyberAiOpen, setCyberAiOpen] = useState(false);
+  const [aiChinaOpen, setAiChinaOpen] = useState(false);
 
   const dayOneEvents = [{
     time: "1400 - 1600",
@@ -36,7 +38,8 @@ const AgendaSection = () => {
     expandable: "cyberAi"
   }, {
     time: "10:55am – 11:25am",
-    title: "AI & Strategic Competition with China"
+    title: "AI & Strategic Competition with China",
+    expandable: "aiChina"
   }, {
     time: "11:35am – 12:05pm",
     title: "Evolution of Warfare in the 21st Century"
