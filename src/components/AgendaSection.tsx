@@ -53,7 +53,8 @@ const AgendaSection = () => {
     title: "Lunch"
   }, {
     time: "1:00pm – 1:30pm",
-    title: "Building in the National Interest"
+    title: "Building in the National Interest",
+    expandable: "nationalInterest"
   }, {
     time: "1:40pm – 2:10pm",
     title: "Building the Next Generation of National Security Talent"
