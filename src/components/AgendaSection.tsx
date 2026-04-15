@@ -1,4 +1,9 @@
+import { useState } from "react";
+import congressPanelImage from "@/assets/congress-panel.png";
+
 const AgendaSection = () => {
+  const [congressOpen, setCongressOpen] = useState(false);
+
   const dayOneEvents = [{
     time: "1400 - 1600",
     title: "National Security Career Fair"
@@ -6,6 +11,7 @@ const AgendaSection = () => {
     time: "1700 - 1900",
     title: "National Security Happy Hour, Sponsored by Shield Capital"
   }];
+
   const dayTwoEvents = [{
     time: "8:15am – 8:55am",
     title: "Attendee Check-In & Breakfast"
@@ -14,7 +20,8 @@ const AgendaSection = () => {
     title: "Opening Remarks"
   }, {
     time: "9:00am – 9:25am",
-    title: "Congress, Innovation, and America's National Security Future"
+    title: "Congress, Innovation, and America's National Security Future",
+    expandable: true
   }, {
     time: "9:30am – 9:55am",
     title: "How DC Shapes Defense Innovation"
@@ -46,6 +53,7 @@ const AgendaSection = () => {
     time: "3:00pm – 4:00pm",
     title: "Closing Reception"
   }];
+
   return <section className="bg-muted py-20">
       <div className="content-container">
         <h2 className="section-header text-foreground">AGENDA</h2>
@@ -73,9 +81,35 @@ const AgendaSection = () => {
             Conference: 2115 Wisconsin Ave NW, Washington, DC 20007
           </p>
           <div className="space-y-4">
-            {dayTwoEvents.map((event, index) => <p key={index} className="text-foreground">
+            {dayTwoEvents.map((event, index) => {
+              if (event.expandable) {
+                return (
+                  <div key={index}>
+                    <p
+                      className="text-foreground cursor-pointer hover:text-primary transition-colors"
+                      onClick={() => setCongressOpen(!congressOpen)}
+                    >
+                      {event.time}: {event.title} <span className="text-sm ml-1">{congressOpen ? "▲" : "▼"}</span>
+                    </p>
+                    {congressOpen && (
+                      <div className="mt-4 ml-4 max-w-2xl">
+                        <img
+                          src={congressPanelImage}
+                          alt="Fireside Chat: Congress, Innovation, and America's National Security Future"
+                          className="w-full h-auto rounded"
+                        />
+                        <p className="text-muted-foreground mt-3 text-sm italic">
+                          Representative Adam Smith (D-WA) Ranking Member, House Armed Services Committee in conversation with Winn Howard, Georgetown MSFS/MBA '26
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                );
+              }
+              return <p key={index} className="text-foreground">
                 {event.time}: {event.title}
-              </p>)}
+              </p>;
+            })}
           </div>
         </div>
       </div>
