@@ -6,6 +6,7 @@ import aiChinaPanelImage from "@/assets/ai-china-panel.png";
 import warfarePanelImage from "@/assets/warfare-panel.png";
 import nationalInterestPanelImage from "@/assets/national-interest-panel.png";
 import nextGenTalentPanelImage from "@/assets/next-gen-talent-panel.png";
+import closingKeynotePanelImage from "@/assets/closing-keynote-panel.png";
 
 const AgendaSection = () => {
   const [congressOpen, setCongressOpen] = useState(false);
@@ -15,6 +16,7 @@ const AgendaSection = () => {
   const [warfareOpen, setWarfareOpen] = useState(false);
   const [nationalInterestOpen, setNationalInterestOpen] = useState(false);
   const [nextGenTalentOpen, setNextGenTalentOpen] = useState(false);
+  const [closingKeynoteOpen, setClosingKeynoteOpen] = useState(false);
 
   const dayOneEvents = [{
     time: "1400 - 1600",
@@ -63,7 +65,8 @@ const AgendaSection = () => {
     expandable: "nextGenTalent"
   }, {
     time: "2:30pm – 2:55pm",
-    title: "Closing Keynote, the Honorable Mike Dodd, Assistant Secretary of War for Critical Technologies"
+    title: "Closing Keynote, the Honorable Mike Dodd, Assistant Secretary of War for Critical Technologies",
+    expandable: "closingKeynote"
   }, {
     time: "2:55pm – 3:00pm",
     title: "Closing Remarks"
@@ -262,6 +265,30 @@ const AgendaSection = () => {
                         />
                         <p className="text-muted-foreground mt-3 text-sm italic">
                           David Rothzeid, Principal, Shield Capital, Laura Shen, EVP of Growth, Code Metal, David Tuttle, CEO of Rune, Alex Jovovic, deputy director at the Center for the Industrial Base and a senior fellow in the Defense and Security Department at the CSIS, for a conversation moderated by Kelly S. Kim (Georgetown Law '28)
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                );
+              }
+              if (event.expandable === "closingKeynote") {
+                return (
+                  <div key={index}>
+                    <p
+                      className="text-foreground cursor-pointer hover:text-primary transition-colors"
+                      onClick={() => setClosingKeynoteOpen(!closingKeynoteOpen)}
+                    >
+                      {event.time}: {event.title} <span className="text-sm ml-1">{closingKeynoteOpen ? "▲" : "▼"}</span>
+                    </p>
+                    {closingKeynoteOpen && (
+                      <div className="mt-4 ml-4 max-w-2xl">
+                        <img
+                          src={closingKeynotePanelImage}
+                          alt="Closing Keynote: Hon. Mike Dodd"
+                          className="w-full h-auto rounded"
+                        />
+                        <p className="text-muted-foreground mt-3 text-sm italic">
+                          Closing Keynote provided by the Honorable Mike Dodd, Assistant Secretary of War for Critical Technologies
                         </p>
                       </div>
                     )}
