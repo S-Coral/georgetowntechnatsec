@@ -217,6 +217,30 @@ const AgendaSection = () => {
                   </div>
                 );
               }
+              if (event.expandable === "nationalInterest") {
+                return (
+                  <div key={index}>
+                    <p
+                      className="text-foreground cursor-pointer hover:text-primary transition-colors"
+                      onClick={() => setNationalInterestOpen(!nationalInterestOpen)}
+                    >
+                      {event.time}: {event.title} <span className="text-sm ml-1">{nationalInterestOpen ? "▲" : "▼"}</span>
+                    </p>
+                    {nationalInterestOpen && (
+                      <div className="mt-4 ml-4 max-w-2xl">
+                        <img
+                          src={nationalInterestPanelImage}
+                          alt="Building in the National Interest"
+                          className="w-full h-auto rounded"
+                        />
+                        <p className="text-muted-foreground mt-3 text-sm italic">
+                          David Rothzeid, Principal, Shield Capital, Laura Shen, EVP of Growth, Code Metal, David Tuttle, CEO of Rune, Alex Jovovic, deputy director at the Center for the Industrial Base and a senior fellow in the Defense and Security Department at the CSIS, for a conversation moderated by Kelly S. Kim (Georgetown Law '28)
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                );
+              }
               return <p key={index} className="text-foreground">
                 {event.time}: {event.title}
               </p>;
