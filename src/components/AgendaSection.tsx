@@ -5,6 +5,7 @@ import cyberAiPanelImage from "@/assets/cyber-ai-panel.png";
 import aiChinaPanelImage from "@/assets/ai-china-panel.png";
 import warfarePanelImage from "@/assets/warfare-panel.png";
 import nationalInterestPanelImage from "@/assets/national-interest-panel.png";
+import nextGenTalentPanelImage from "@/assets/next-gen-talent-panel.png";
 
 const AgendaSection = () => {
   const [congressOpen, setCongressOpen] = useState(false);
@@ -13,6 +14,7 @@ const AgendaSection = () => {
   const [aiChinaOpen, setAiChinaOpen] = useState(false);
   const [warfareOpen, setWarfareOpen] = useState(false);
   const [nationalInterestOpen, setNationalInterestOpen] = useState(false);
+  const [nextGenTalentOpen, setNextGenTalentOpen] = useState(false);
 
   const dayOneEvents = [{
     time: "1400 - 1600",
@@ -57,7 +59,8 @@ const AgendaSection = () => {
     expandable: "nationalInterest"
   }, {
     time: "1:40pm – 2:10pm",
-    title: "Building the Next Generation of National Security Talent"
+    title: "Building the Next Generation of National Security Talent",
+    expandable: "nextGenTalent"
   }, {
     time: "2:30pm – 2:55pm",
     title: "Closing Keynote, the Honorable Mike Dodd, Assistant Secretary of War for Critical Technologies"
@@ -211,6 +214,30 @@ const AgendaSection = () => {
                         />
                         <p className="text-muted-foreground mt-3 text-sm italic">
                           Carmella Teeter, Director of Capability Development and Innovation, Office of the Assistant Secretary of War for Special Operations and Low-Intensity Conflict, Brian Carbaugh, CEO of Andesite, former Director of the CIA Special Activities Center, Gulsanna Mamediieva, Georgetown McCourt Fellow and former Director of Ukrainian Digital Transformation, and Dan Madden, Principal of the National Security Practice at Squadra Ventures for a conversation moderated by Elisha Clark (Georgetown MS DSPP '26)
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                );
+              }
+              if (event.expandable === "nextGenTalent") {
+                return (
+                  <div key={index}>
+                    <p
+                      className="text-foreground cursor-pointer hover:text-primary transition-colors"
+                      onClick={() => setNextGenTalentOpen(!nextGenTalentOpen)}
+                    >
+                      {event.time}: {event.title} <span className="text-sm ml-1">{nextGenTalentOpen ? "▲" : "▼"}</span>
+                    </p>
+                    {nextGenTalentOpen && (
+                      <div className="mt-4 ml-4 max-w-2xl">
+                        <img
+                          src={nextGenTalentPanelImage}
+                          alt="Fireside Chat: Building the Next Generation of National Security Talent"
+                          className="w-full h-auto rounded"
+                        />
+                        <p className="text-muted-foreground mt-3 text-sm italic">
+                          Arun Gupta, CEO of NobleReach and Merritt Ogle, CSO of the Silicon Valley Defense Group in a conversation moderated by Sam Koralnik (Georgetown MBA '26)
                         </p>
                       </div>
                     )}
