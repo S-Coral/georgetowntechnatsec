@@ -23,7 +23,7 @@ const AgendaSection = () => {
     title: "Cyber & AI at Scale"
   }, {
     time: "10:55am – 11:25am",
-    title: "AI & Strategic Competition w China"
+    title: "AI & Strategic Competition with China"
   }, {
     time: "11:35am – 12:05pm",
     title: "Evolution of Warfare in the 21st Century"
