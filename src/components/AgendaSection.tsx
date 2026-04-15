@@ -190,6 +190,30 @@ const AgendaSection = () => {
                   </div>
                 );
               }
+              if (event.expandable === "warfare") {
+                return (
+                  <div key={index}>
+                    <p
+                      className="text-foreground cursor-pointer hover:text-primary transition-colors"
+                      onClick={() => setWarfareOpen(!warfareOpen)}
+                    >
+                      {event.time}: {event.title} <span className="text-sm ml-1">{warfareOpen ? "▲" : "▼"}</span>
+                    </p>
+                    {warfareOpen && (
+                      <div className="mt-4 ml-4 max-w-2xl">
+                        <img
+                          src={warfarePanelImage}
+                          alt="Evolution of Warfare in the 21st Century"
+                          className="w-full h-auto rounded"
+                        />
+                        <p className="text-muted-foreground mt-3 text-sm italic">
+                          Carmella Teeter, Director of Capability Development and Innovation, Office of the Assistant Secretary of War for Special Operations and Low-Intensity Conflict, Brian Carbaugh, CEO of Andesite, former Director of the CIA Special Activities Center, Gulsanna Mamediieva, Georgetown McCourt Fellow and former Director of Ukrainian Digital Transformation, and Dan Madden, Principal of the National Security Practice at Squadra Ventures for a conversation moderated by Elisha Clark (Georgetown MS DSPP '26)
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                );
+              }
               return <p key={index} className="text-foreground">
                 {event.time}: {event.title}
               </p>;
