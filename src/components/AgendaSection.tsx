@@ -2,11 +2,13 @@ import { useState } from "react";
 import congressPanelImage from "@/assets/congress-panel.png";
 import dcDefensePanelImage from "@/assets/dc-defense-panel.png";
 import cyberAiPanelImage from "@/assets/cyber-ai-panel.png";
+import aiChinaPanelImage from "@/assets/ai-china-panel.png";
 
 const AgendaSection = () => {
   const [congressOpen, setCongressOpen] = useState(false);
   const [dcDefenseOpen, setDcDefenseOpen] = useState(false);
   const [cyberAiOpen, setCyberAiOpen] = useState(false);
+  const [aiChinaOpen, setAiChinaOpen] = useState(false);
 
   const dayOneEvents = [{
     time: "1400 - 1600",
@@ -36,7 +38,8 @@ const AgendaSection = () => {
     expandable: "cyberAi"
   }, {
     time: "10:55am – 11:25am",
-    title: "AI & Strategic Competition with China"
+    title: "AI & Strategic Competition with China",
+    expandable: "aiChina"
   }, {
     time: "11:35am – 12:05pm",
     title: "Evolution of Warfare in the 21st Century"
@@ -154,6 +157,30 @@ const AgendaSection = () => {
                         />
                         <p className="text-muted-foreground mt-3 text-sm italic">
                           Kemba Walden, President of the Paladin Global Institute and former Interim National Cyber Director, Hon. Dr Michael Sulmeyer, Georgetown Professor of the Practice, and Deputy Assistant Secretary of Defense for Cyber, and Ross Nodurft, Executive Director Alliance for Digital Innovation, for a conversation moderated by Sam Koralnik (Georgetown MBA '26)
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                );
+              }
+              if (event.expandable === "aiChina") {
+                return (
+                  <div key={index}>
+                    <p
+                      className="text-foreground cursor-pointer hover:text-primary transition-colors"
+                      onClick={() => setAiChinaOpen(!aiChinaOpen)}
+                    >
+                      {event.time}: {event.title} <span className="text-sm ml-1">{aiChinaOpen ? "▲" : "▼"}</span>
+                    </p>
+                    {aiChinaOpen && (
+                      <div className="mt-4 ml-4 max-w-2xl">
+                        <img
+                          src={aiChinaPanelImage}
+                          alt="AI and Strategic Competition: The U.S.-China Technology Race"
+                          className="w-full h-auto rounded"
+                        />
+                        <p className="text-muted-foreground mt-3 text-sm italic">
+                          Josh Marcuse (Google), Kristine Lee (Anthropic), Molly Montgomery (Meta), and Aaron Brown (Lumbra AI), for a conversation moderated by Shannon Vaughn (Georgetown MA-IBP '25)
                         </p>
                       </div>
                     )}
