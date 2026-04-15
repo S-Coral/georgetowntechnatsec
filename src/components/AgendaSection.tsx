@@ -46,7 +46,7 @@ const AgendaSection = () => {
             April 17th, 2026
           </h3>
           <p className="text-muted-foreground italic mb-6">
-            Conference: Register for Location
+            Conference: 2115 Wisconsin Ave NW, Washington, DC 20007
           </p>
           <div className="space-y-4">
             {dayTwoEvents.map((event, index) => <p key={index} className="text-foreground">
