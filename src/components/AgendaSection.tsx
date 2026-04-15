@@ -4,6 +4,7 @@ import dcDefensePanelImage from "@/assets/dc-defense-panel.png";
 import cyberAiPanelImage from "@/assets/cyber-ai-panel.png";
 import aiChinaPanelImage from "@/assets/ai-china-panel.png";
 import warfarePanelImage from "@/assets/warfare-panel.png";
+import nationalInterestPanelImage from "@/assets/national-interest-panel.png";
 
 const AgendaSection = () => {
   const [congressOpen, setCongressOpen] = useState(false);
