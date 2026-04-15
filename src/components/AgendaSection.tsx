@@ -7,20 +7,44 @@ const AgendaSection = () => {
     title: "National Security Happy Hour, Sponsored by Shield Capital"
   }];
   const dayTwoEvents = [{
-    time: "0800 - 0900",
-    title: "Registration & Breakfast"
+    time: "8:15am – 8:55am",
+    title: "Attendee Check-In & Breakfast"
   }, {
-    time: "0900 - 1200",
-    title: "Keynotes, Panels, & Networking (Keynote Speakers and Panelists Coming Soon)"
+    time: "8:55am – 9:00am",
+    title: "Opening Remarks"
   }, {
-    time: "1200 - 1300",
+    time: "9:00am – 9:25am",
+    title: "Congress, Innovation, and America's National Security Future"
+  }, {
+    time: "9:30am – 9:55am",
+    title: "How DC Shapes Defense Innovation"
+  }, {
+    time: "10:05am – 10:35am",
+    title: "Cyber & AI at Scale"
+  }, {
+    time: "10:55am – 11:25am",
+    title: "AI & Strategic Competition w China"
+  }, {
+    time: "11:35am – 12:05pm",
+    title: "Evolution of Warfare in the 21st Century"
+  }, {
+    time: "12:05pm – 12:50pm",
     title: "Lunch"
   }, {
-    time: "1300 - 1500",
-    title: "Keynotes, Panels, & Networking (Keynote Speakers and Panelists Coming Soon)"
+    time: "1:00pm – 1:30pm",
+    title: "Building in the National Interest"
   }, {
-    time: "1500 - 1600",
-    title: "Post-Conference Reception"
+    time: "1:40pm – 2:10pm",
+    title: "Building the Next Generation of National Security Talent"
+  }, {
+    time: "2:30pm – 2:55pm",
+    title: "Closing Keynote, the Honorable Mike Dodd, Assistant Secretary of War for Critical Technologies"
+  }, {
+    time: "2:55pm – 3:00pm",
+    title: "Closing Remarks"
+  }, {
+    time: "3:00pm – 4:00pm",
+    title: "Closing Reception"
   }];
   return <section className="bg-muted py-20">
       <div className="content-container">
