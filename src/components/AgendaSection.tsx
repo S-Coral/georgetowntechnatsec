@@ -4,6 +4,7 @@ import dcDefensePanelImage from "@/assets/dc-defense-panel.png";
 import cyberAiPanelImage from "@/assets/cyber-ai-panel.png";
 import aiChinaPanelImage from "@/assets/ai-china-panel.png";
 import warfarePanelImage from "@/assets/warfare-panel.png";
+import nationalInterestPanelImage from "@/assets/national-interest-panel.png";
 
 const AgendaSection = () => {
   const [congressOpen, setCongressOpen] = useState(false);
@@ -11,6 +12,7 @@ const AgendaSection = () => {
   const [cyberAiOpen, setCyberAiOpen] = useState(false);
   const [aiChinaOpen, setAiChinaOpen] = useState(false);
   const [warfareOpen, setWarfareOpen] = useState(false);
+  const [nationalInterestOpen, setNationalInterestOpen] = useState(false);
 
   const dayOneEvents = [{
     time: "1400 - 1600",
@@ -51,7 +53,8 @@ const AgendaSection = () => {
     title: "Lunch"
   }, {
     time: "1:00pm – 1:30pm",
-    title: "Building in the National Interest"
+    title: "Building in the National Interest",
+    expandable: "nationalInterest"
   }, {
     time: "1:40pm – 2:10pm",
     title: "Building the Next Generation of National Security Talent"
@@ -208,6 +211,30 @@ const AgendaSection = () => {
                         />
                         <p className="text-muted-foreground mt-3 text-sm italic">
                           Carmella Teeter, Director of Capability Development and Innovation, Office of the Assistant Secretary of War for Special Operations and Low-Intensity Conflict, Brian Carbaugh, CEO of Andesite, former Director of the CIA Special Activities Center, Gulsanna Mamediieva, Georgetown McCourt Fellow and former Director of Ukrainian Digital Transformation, and Dan Madden, Principal of the National Security Practice at Squadra Ventures for a conversation moderated by Elisha Clark (Georgetown MS DSPP '26)
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                );
+              }
+              if (event.expandable === "nationalInterest") {
+                return (
+                  <div key={index}>
+                    <p
+                      className="text-foreground cursor-pointer hover:text-primary transition-colors"
+                      onClick={() => setNationalInterestOpen(!nationalInterestOpen)}
+                    >
+                      {event.time}: {event.title} <span className="text-sm ml-1">{nationalInterestOpen ? "▲" : "▼"}</span>
+                    </p>
+                    {nationalInterestOpen && (
+                      <div className="mt-4 ml-4 max-w-2xl">
+                        <img
+                          src={nationalInterestPanelImage}
+                          alt="Building in the National Interest"
+                          className="w-full h-auto rounded"
+                        />
+                        <p className="text-muted-foreground mt-3 text-sm italic">
+                          David Rothzeid, Principal, Shield Capital, Laura Shen, EVP of Growth, Code Metal, David Tuttle, CEO of Rune, Alex Jovovic, deputy director at the Center for the Industrial Base and a senior fellow in the Defense and Security Department at the CSIS, for a conversation moderated by Kelly S. Kim (Georgetown Law '28)
                         </p>
                       </div>
                     )}
