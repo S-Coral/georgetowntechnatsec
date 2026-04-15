@@ -3,12 +3,14 @@ import congressPanelImage from "@/assets/congress-panel.png";
 import dcDefensePanelImage from "@/assets/dc-defense-panel.png";
 import cyberAiPanelImage from "@/assets/cyber-ai-panel.png";
 import aiChinaPanelImage from "@/assets/ai-china-panel.png";
+import warfarePanelImage from "@/assets/warfare-panel.png";
 
 const AgendaSection = () => {
   const [congressOpen, setCongressOpen] = useState(false);
   const [dcDefenseOpen, setDcDefenseOpen] = useState(false);
   const [cyberAiOpen, setCyberAiOpen] = useState(false);
   const [aiChinaOpen, setAiChinaOpen] = useState(false);
+  const [warfareOpen, setWarfareOpen] = useState(false);
 
   const dayOneEvents = [{
     time: "1400 - 1600",
@@ -42,7 +44,8 @@ const AgendaSection = () => {
     expandable: "aiChina"
   }, {
     time: "11:35am – 12:05pm",
-    title: "Evolution of Warfare in the 21st Century"
+    title: "Evolution of Warfare in the 21st Century",
+    expandable: "warfare"
   }, {
     time: "12:05pm – 12:50pm",
     title: "Lunch"
