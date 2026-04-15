@@ -3,12 +3,14 @@ import congressPanelImage from "@/assets/congress-panel.png";
 import dcDefensePanelImage from "@/assets/dc-defense-panel.png";
 import cyberAiPanelImage from "@/assets/cyber-ai-panel.png";
 import aiChinaPanelImage from "@/assets/ai-china-panel.png";
+import warfarePanelImage from "@/assets/warfare-panel.png";
 
 const AgendaSection = () => {
   const [congressOpen, setCongressOpen] = useState(false);
   const [dcDefenseOpen, setDcDefenseOpen] = useState(false);
   const [cyberAiOpen, setCyberAiOpen] = useState(false);
   const [aiChinaOpen, setAiChinaOpen] = useState(false);
+  const [warfareOpen, setWarfareOpen] = useState(false);
 
   const dayOneEvents = [{
     time: "1400 - 1600",
@@ -42,7 +44,8 @@ const AgendaSection = () => {
     expandable: "aiChina"
   }, {
     time: "11:35am – 12:05pm",
-    title: "Evolution of Warfare in the 21st Century"
+    title: "Evolution of Warfare in the 21st Century",
+    expandable: "warfare"
   }, {
     time: "12:05pm – 12:50pm",
     title: "Lunch"
@@ -181,6 +184,30 @@ const AgendaSection = () => {
                         />
                         <p className="text-muted-foreground mt-3 text-sm italic">
                           Josh Marcuse (Google), Kristine Lee (Anthropic), Molly Montgomery (Meta), and Aaron Brown (Lumbra AI), for a conversation moderated by Shannon Vaughn (Georgetown MA-IBP '25)
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                );
+              }
+              if (event.expandable === "warfare") {
+                return (
+                  <div key={index}>
+                    <p
+                      className="text-foreground cursor-pointer hover:text-primary transition-colors"
+                      onClick={() => setWarfareOpen(!warfareOpen)}
+                    >
+                      {event.time}: {event.title} <span className="text-sm ml-1">{warfareOpen ? "▲" : "▼"}</span>
+                    </p>
+                    {warfareOpen && (
+                      <div className="mt-4 ml-4 max-w-2xl">
+                        <img
+                          src={warfarePanelImage}
+                          alt="Evolution of Warfare in the 21st Century"
+                          className="w-full h-auto rounded"
+                        />
+                        <p className="text-muted-foreground mt-3 text-sm italic">
+                          Carmella Teeter, Director of Capability Development and Innovation, Office of the Assistant Secretary of War for Special Operations and Low-Intensity Conflict, Brian Carbaugh, CEO of Andesite, former Director of the CIA Special Activities Center, Gulsanna Mamediieva, Georgetown McCourt Fellow and former Director of Ukrainian Digital Transformation, and Dan Madden, Principal of the National Security Practice at Squadra Ventures for a conversation moderated by Elisha Clark (Georgetown MS DSPP '26)
                         </p>
                       </div>
                     )}
