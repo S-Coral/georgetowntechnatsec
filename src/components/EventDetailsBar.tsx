@@ -15,7 +15,7 @@ const EventDetailsBar = () => {
           {/* Where */}
           <div className="md:text-right">
             <h2 className="section-header text-primary-foreground/70 mb-3">WHERE</h2>
-            <p className="text-primary-foreground text-lg text-right">Georgetown University, Wisconsin Avenue Building</p>
+            <p className="text-primary-foreground text-lg text-right">Wisconsin Avenue Building</p>
             <p className="text-primary-foreground/90 text-right">
               2115 Wisconsin Ave NW, Washington, DC 20007
             </p>
