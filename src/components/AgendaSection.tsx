@@ -1,10 +1,12 @@
 import { useState } from "react";
 import congressPanelImage from "@/assets/congress-panel.png";
 import dcDefensePanelImage from "@/assets/dc-defense-panel.png";
+import cyberAiPanelImage from "@/assets/cyber-ai-panel.png";
 
 const AgendaSection = () => {
   const [congressOpen, setCongressOpen] = useState(false);
   const [dcDefenseOpen, setDcDefenseOpen] = useState(false);
+  const [cyberAiOpen, setCyberAiOpen] = useState(false);
 
   const dayOneEvents = [{
     time: "1400 - 1600",
@@ -30,7 +32,8 @@ const AgendaSection = () => {
     expandable: "dcDefense"
   }, {
     time: "10:05am – 10:35am",
-    title: "Cyber & AI at Scale"
+    title: "Cyber & AI at Scale",
+    expandable: "cyberAi"
   }, {
     time: "10:55am – 11:25am",
     title: "AI & Strategic Competition with China"
@@ -127,6 +130,30 @@ const AgendaSection = () => {
                         />
                         <p className="text-muted-foreground mt-3 text-sm italic">
                           Gina Sims, Director of the newly reauthorized SBIR program, Matt Cronin (a16z), Christine Kueng (J2 Ventures), Hon. Veronica Daigle (RedCell Partners), in conversation with moderator Margo Spiritus (Georgetown MA-IBP '25 &amp; Georgetown EIR).
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                );
+              }
+              if (event.expandable === "cyberAi") {
+                return (
+                  <div key={index}>
+                    <p
+                      className="text-foreground cursor-pointer hover:text-primary transition-colors"
+                      onClick={() => setCyberAiOpen(!cyberAiOpen)}
+                    >
+                      {event.time}: {event.title} <span className="text-sm ml-1">{cyberAiOpen ? "▲" : "▼"}</span>
+                    </p>
+                    {cyberAiOpen && (
+                      <div className="mt-4 ml-4 max-w-2xl">
+                        <img
+                          src={cyberAiPanelImage}
+                          alt="Seeing First, Deciding Faster: Cyber, and AI at Scale"
+                          className="w-full h-auto rounded"
+                        />
+                        <p className="text-muted-foreground mt-3 text-sm italic">
+                          Kemba Walden, President of the Paladin Global Institute and former Interim National Cyber Director, Hon. Dr Michael Sulmeyer, Georgetown Professor of the Practice, and Deputy Assistant Secretary of Defense for Cyber, and Ross Nodurft, Executive Director Alliance for Digital Innovation, for a conversation moderated by Sam Koralnik (Georgetown MBA '26)
                         </p>
                       </div>
                     )}
