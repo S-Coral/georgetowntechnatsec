@@ -12,6 +12,7 @@ const AgendaSection = () => {
   const [cyberAiOpen, setCyberAiOpen] = useState(false);
   const [aiChinaOpen, setAiChinaOpen] = useState(false);
   const [warfareOpen, setWarfareOpen] = useState(false);
+  const [nationalInterestOpen, setNationalInterestOpen] = useState(false);
 
   const dayOneEvents = [{
     time: "1400 - 1600",
