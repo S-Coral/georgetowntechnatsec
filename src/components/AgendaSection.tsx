@@ -6,6 +6,7 @@ import aiChinaPanelImage from "@/assets/ai-china-panel.png";
 import warfarePanelImage from "@/assets/warfare-panel.png";
 import nationalInterestPanelImage from "@/assets/national-interest-panel.png";
 import nextGenTalentPanelImage from "@/assets/next-gen-talent-panel.png";
+import closingKeynotePanelImage from "@/assets/closing-keynote-panel.png";
 
 const AgendaSection = () => {
   const [congressOpen, setCongressOpen] = useState(false);
@@ -15,6 +16,7 @@ const AgendaSection = () => {
   const [warfareOpen, setWarfareOpen] = useState(false);
   const [nationalInterestOpen, setNationalInterestOpen] = useState(false);
   const [nextGenTalentOpen, setNextGenTalentOpen] = useState(false);
+  const [closingKeynoteOpen, setClosingKeynoteOpen] = useState(false);
 
   const dayOneEvents = [{
     time: "1400 - 1600",
@@ -63,7 +65,8 @@ const AgendaSection = () => {
     expandable: "nextGenTalent"
   }, {
     time: "2:30pm – 2:55pm",
-    title: "Closing Keynote, the Honorable Mike Dodd, Assistant Secretary of War for Critical Technologies"
+    title: "Closing Keynote, the Honorable Mike Dodd, Assistant Secretary of War for Critical Technologies",
+    expandable: "closingKeynote"
   }, {
     time: "2:55pm – 3:00pm",
     title: "Closing Remarks"
