@@ -163,6 +163,30 @@ const AgendaSection = () => {
                   </div>
                 );
               }
+              if (event.expandable === "aiChina") {
+                return (
+                  <div key={index}>
+                    <p
+                      className="text-foreground cursor-pointer hover:text-primary transition-colors"
+                      onClick={() => setAiChinaOpen(!aiChinaOpen)}
+                    >
+                      {event.time}: {event.title} <span className="text-sm ml-1">{aiChinaOpen ? "▲" : "▼"}</span>
+                    </p>
+                    {aiChinaOpen && (
+                      <div className="mt-4 ml-4 max-w-2xl">
+                        <img
+                          src={aiChinaPanelImage}
+                          alt="AI and Strategic Competition: The U.S.-China Technology Race"
+                          className="w-full h-auto rounded"
+                        />
+                        <p className="text-muted-foreground mt-3 text-sm italic">
+                          Josh Marcuse (Google), Kristine Lee (Anthropic), Molly Montgomery (Meta), and Aaron Brown (Lumbra AI), for a conversation moderated by Shannon Vaughn (Georgetown MA-IBP '25)
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                );
+              }
               return <p key={index} className="text-foreground">
                 {event.time}: {event.title}
               </p>;
