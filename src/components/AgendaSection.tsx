@@ -22,7 +22,7 @@ const AgendaSection = () => {
     time: "1400 - 1600",
     title: "National Security Career Fair"
   }, {
-    time: "1700 - 1900",
+    time: "16:30 - 18:30",
     title: "National Security Happy Hour, Sponsored by Shield Capital"
   }];
 
