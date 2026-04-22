@@ -4,7 +4,7 @@ type LogoEntry = { src: string; alt: string; href: string; invertOnLight?: boole
 
 const hosts: LogoEntry[] = [
   { src: "/lovable-uploads/McDonough_Military_Association.jpg", alt: "McDonough Military Association", href: "https://www.linkedin.com/company/mcdonough-military-association-georgetown/about/" },
-  { src: "/lovable-uploads/MBA_E_VC_Club_v2.png", alt: "Georgetown Entrepreneurship MBA Venture Capital Club", href: "https://msbgeorgetown.campusgroups.com/evc/home/" },
+  { src: "/lovable-uploads/MBA_E_VC_Club_v3.png", alt: "Georgetown Entrepreneurship MBA Venture Capital Club", href: "https://msbgeorgetown.campusgroups.com/evc/home/" },
   { src: "/lovable-uploads/NDPI_Logo.jpeg", alt: "National Defense Policy Initiative", href: "https://www.instagram.com/ndpigu/" },
   { src: "/lovable-uploads/CSET_Logo_Vertical_PMS293_1.png", alt: "Center for Security and Emerging Technology", href: "https://cset.georgetown.edu/" },
 ];
